@@ -3,10 +3,6 @@ La configuration à positionner dans ce répertoire est à récupếrer dans [co
  
 Il est possible de créer un fichier env.php dans le répertoire /etc/LibM2 pour modifier le fonctionnement de la configuration. S'inspirer du fichier [env.php](https://github.com/messagerie-melanie2/ORM-M2/blob/master/env.php) interne à l'ORM pour plus d'informations.
 
-<h2>Table des matières</h2>
-
-[[_TOC_]]
-
 <h2>Configuration de la base de données PostgreSQL</h2>
 
 La configuration de la base de données PostgreSQL se fait dans le fichier [config/default/sql.php](https://github.com/messagerie-melanie2/ORM-M2/tree/master/config/default/sql.php)
