@@ -1,4 +1,4 @@
-[Retour doc ORM](https://github.com/messagerie-melanie2/ORM-M2/wiki) | [Retour doc Webmail](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/doc/-/wikis/home)
+[Retour doc ORM](https://github.com/messagerie-melanie2/ORM-M2/wiki) | [Retour doc Webmail](https://github.com/messagerie-melanie2/Roundcube-Mel/wiki)
 
 Actuellement seules les bases de données PostgreSQL sont supportées par l'ORM et le schéma SQL.
 
