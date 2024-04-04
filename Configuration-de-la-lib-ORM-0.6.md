@@ -169,6 +169,30 @@ Voici le mapping par défaut configuré pour l'environnement MCE (les champs "fu
     "title"                   => 'title',                         // Titre
 ```
 
+<h2>Configuration de l'envoi de mails</h2>
+
+La configuration de l'envoi des mails se fait dans le fichier [config/default/mail.php](https://github.com/messagerie-melanie2/ORM-M2/tree/master/config/default/mail.php)
+
+L'ORM peut se substituer à la fonction PHP mail() pour envoyer des mails via la librairie [PHPMailer](https://github.com/PHPMailer/PHPMailer), c'est utile notamment lorsque l'utilisation d'un Postfix local n'est pas possible.
+
+Une configuration avec plusieurs adresses d'émissions est possible via le multi senders
+
+```php
+    const SENDERS = [
+        // Configuration par défaut, utilisée si les autres configurations ne sont pas trouvées
+        'default' => [
+            'from'          => 'email@example.com',
+            'host'          => 'smtp.example.com',
+            'port'          => 25,
+            'smtpAuth'      => true,
+            'username'      => 'login',
+            'password'      => 'password',
+            'smtpSecure'    => 'tls',
+        ],
+    ];
+```
+
+À l'heure actuelle une configuration `'bnum'` peut être utilisée pour les envois de mails depuis le Webmail et une configuration `'pegase'` peut être utilisée pour les envois de mails depuis Pégase.
 
 <h2>Configuration générale de l'ORM</h2>
 
